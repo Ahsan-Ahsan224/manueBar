@@ -1,0 +1,56 @@
+.modelOverlay{
+  width: 100vw;
+  height: 100vh;
+   position: fixed;
+  background-color: rgba(0, 0, 0, 0.5);
+display: none;
+transition: 0.3s;
+   top: 0;
+  left: 0;
+ 
+}
+.ModelDiv{
+   width: 320px;
+  height: 320px;
+   position: fixed;
+   left: 50%;
+   top : -500px;
+   transform : translate(-50%,-50%);
+  text-align: center;
+  background-color : white;
+}
+
+.showModel{
+  display: block;
+}
+.showModelDiv{
+  top: 50%;
+  transition: 0.3s;
+}
+
+.enquiry{
+  top: 100px;
+  position: fixed;
+  right: -30px;
+  transform: rotate(90deg);
+
+}
+.butback{
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 15px;
+  border: none;
+  background-color: rgb(75, 227, 20);
+ 
+}
+.butback:hover{
+  color: red;
+}
+.homepage{
+  text-align: center;
+  margin-top: 0px;
+  margin-left: 300px;
+  font-size: 40px;
+  color: blue;
+}
